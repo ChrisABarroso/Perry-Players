@@ -31,7 +31,7 @@ const details = {
     synopsis:
       "Deep beneath the sea, Ariel, the youngest daughter of King Triton, longs to leave her ocean home and live in the world above. When she falls for the human Prince Eric, she strikes a dangerous bargain with the sea witch Ursula: her voice in exchange for legs. With the help of her friends Sebastian, Flounder and Scuttle, Ariel has just three days to win the prince's heart. Filled with unforgettable songs like \"Under the Sea\" and \"Part of Your World,\" The Little Mermaid is a heartwarming tale of courage, family and finding where you belong.",
     performances: 'February 19 – 28, 2027',
-    auditions: 'December 13 & 14, 2026',
+    auditions: 'December 14 & 15, 2026',
     auditionTimes: '7:00 PM',
   },
 }
